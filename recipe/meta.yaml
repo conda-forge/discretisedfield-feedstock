@@ -1,13 +1,13 @@
 {% set name = "discretisedfield" %}
-{% set version = "0.92.0" %}
+{% set version = "0.93.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('_', '-') }}-{{ version }}.tar.gz
-  sha256: c540ff2c68bf24555fbaca64cadc1d383f447f6510740aac400c887cb7526588
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('_', '-') }}-{{ version }}.tar.gz
+  sha256: 3c4391955081db2d1d335fecf7867cf5ef69217a3e256654b1d54b5311b77572
 
 build:
   noarch: python
